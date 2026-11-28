@@ -1,0 +1,284 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Semantic Color Palette — AURA Studio Design System */
+  --color-warm-ivory: #F8F5F0;
+  --color-soft-beige: #E8DED2;
+  --color-dusty-rose: #D8B4B0;
+  --color-deep-brown: #45352F;
+  --color-charcoal: #292929;
+  --color-pure-white: #FFFFFF;
+
+  --color-primary: #292929;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #45352F;
+  --color-on-primary-container: #F8F5F0;
+
+  --color-secondary: #745754;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #D8B4B0;
+  --color-on-secondary-container: #292929;
+
+  --color-tertiary: #45352F;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #E8DED2;
+  --color-on-tertiary-container: #292929;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-background: #F8F5F0;
+  --color-on-background: #292929;
+  --color-surface: #FFFFFF;
+  --color-surface-dim: #EAE4DC;
+  --color-surface-bright: #FFFFFF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F8F5F0;
+  --color-surface-container: #E8DED2;
+  --color-surface-container-high: #DFD3C5;
+  --color-surface-container-highest: #D5C7B7;
+  --color-on-surface: #292929;
+  --color-surface-variant: #EFDFDA;
+  --color-on-surface-variant: #4F4541;
+  --color-outline: #817570;
+  --color-outline-variant: #E8DED2;
+
+  --color-inverse-surface: #292929;
+  --color-inverse-on-surface: #F8F5F0;
+  --color-inverse-primary: #D8B4B0;
+
+  /* Typography Families */
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Architectural Radius Scale */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-DEFAULT: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
+
+  /* Spacing Rhythm (8px base) */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section: 72px;
+  --spacing-page-margin: 48px;
+
+  /* Motion Curves */
+  --ease-state: ease-out;
+  --ease-zoom: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-surface: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-warm-ivory);
+    color: var(--color-charcoal);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-charcoal);
+    outline-offset: 2px;
+  }
+}
+
+/* Typography Tokens from aura_studio_design_system.md */
+.type-display-lg {
+  font-family: var(--font-serif);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 38px;
+  letter-spacing: -0.25px;
+  text-wrap: balance;
+}
+@media (min-width: 1024px) {
+  .type-display-lg {
+    font-size: 56px;
+    line-height: 62px;
+    letter-spacing: -0.5px;
+  }
+}
+
+.type-display-md {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 34px;
+  letter-spacing: -0.2px;
+  text-wrap: balance;
+}
+@media (min-width: 1024px) {
+  .type-display-md {
+    font-size: 44px;
+    line-height: 50px;
+    letter-spacing: -0.25px;
+  }
+}
+
+.type-headline-lg {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 30px;
+  letter-spacing: 0px;
+  text-wrap: balance;
+}
+@media (min-width: 1024px) {
+  .type-headline-lg {
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: -0.2px;
+  }
+}
+
+.type-headline-md {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 36px;
+  letter-spacing: 0px;
+}
+
+.type-headline-sm {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: 0px;
+}
+
+.type-title-lg {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: 0px;
+}
+
+.type-title-md {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 22px;
+  letter-spacing: 0.1px;
+}
+
+.type-title-sm {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  letter-spacing: 0.4px;
+}
+
+.type-body-lg {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+
+.type-body-md {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: 0px;
+}
+
+.type-body-sm {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0.1px;
+}
+
+.type-label-lg {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.type-label-md {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.type-label-sm {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0.4px;
+}
+
+/* Container Rhythm: 1440px max-w with 16px mobile / 24px tablet / 48px desktop */
+.aura-container {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+@media (min-width: 768px) {
+  .aura-container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+@media (min-width: 1024px) {
+  .aura-container {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
+
+/* Motion Tokens */
+.aura-transition-state {
+  transition-property: color, background-color, border-color, opacity;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+}
+
+.aura-image-zoom {
+  transition: transform 300ms cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+.aura-drawer-enter {
+  transition: transform 240ms cubic-bezier(0.2, 0, 0, 1), opacity 240ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

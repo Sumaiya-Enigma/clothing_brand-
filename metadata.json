@@ -1,0 +1,6 @@
+{
+  "name": "AURA Studio",
+  "description": "Effortless Style. Everyday Confidence. Contemporary women's fashion e-commerce tailored for Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
